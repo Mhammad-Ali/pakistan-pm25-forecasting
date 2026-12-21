@@ -1,0 +1,13 @@
+feature,mae_increase
+pm25_lag_0h,12.62
+pm25_lag_24h,9.15
+pm25_lag_168h,2.56
+pm25_lag_48h,1.76
+pm25_change_24h,1.54
+pm25_lag_3h,0.67
+pm25_lag_12h,0.66
+pm25_mean_24h,0.63
+pm25_lag_1h,0.33
+city_Quetta,0.29
+pm25_lag_2h,0.25
+city_Faisalabad,0.16

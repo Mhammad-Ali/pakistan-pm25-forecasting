@@ -1,0 +1,9 @@
+model,mae,rmse,bias,r2,mae_vs_baseline_pct
+Baseline: same as today,24.22,39.54,-0.42,0.66,0.0
+Baseline: last-24h average,33.35,49.39,-0.55,0.47,-37.68
+Linear model,23.45,36.64,-2.52,0.71,3.18
+Gradient boosting,24.45,39.68,-4.88,0.66,-0.93
+Gradient boosting + weather forecast,22.5,35.75,-4.3,0.72,7.12
+"Linear model, log change",27.01,46.29,-9.88,0.53,-11.51
+"Gradient boosting, log change",23.77,38.88,-8.66,0.67,1.87
+"Gradient boosting, log change + weather forecast",21.46,34.35,-6.64,0.74,11.4
