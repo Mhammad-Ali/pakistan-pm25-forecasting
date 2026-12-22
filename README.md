@@ -79,9 +79,17 @@ real weather forecast could add, so it is an upper bound, not a realistic result
 Every baseline and model is a run in MLflow, with its parameters and validation and test metrics,
 including the weaker models, so the comparison is complete.
 
+![MLflow runs](docs/mlflow_runs.png)
+
+The eight runs of the final comparison, with test MAE, validation bias and test RMSE. The
+"same as today" persistence baseline scores a test MAE of 24.2, and only the gradient boosting
+models given the actual weather (`*_plus_weather`) clearly beat it.
+
 ```bash
-mlflow ui --backend-store-uri sqlite:///mlflow.db    # open http://127.0.0.1:5000
+mlflow ui --backend-store-uri sqlite:///mlflow.db --port 5050    # open http://127.0.0.1:5050
 ```
+
+(Port 5050, because macOS uses port 5000 for AirPlay.)
 
 ## Run it
 
